@@ -1,0 +1,12 @@
+/media/aluno/BEAX/api-produtos2/src/main/java/Categoria.java
+/media/aluno/BEAX/api-produtos2/src/main/java/com/controleestoque/api_estoque/ApiProdutosApplication.java
+/media/aluno/BEAX/api-produtos2/src/main/java/com/controleestoque/api_estoque/controller/CategoriaController.java
+/media/aluno/BEAX/api-produtos2/src/main/java/com/controleestoque/api_estoque/controller/FornecedorController.java
+/media/aluno/BEAX/api-produtos2/src/main/java/com/controleestoque/api_estoque/controller/ProdutoController.java
+/media/aluno/BEAX/api-produtos2/src/main/java/com/controleestoque/api_estoque/model/Estoque.java
+/media/aluno/BEAX/api-produtos2/src/main/java/com/controleestoque/api_estoque/model/Fornecedor.java
+/media/aluno/BEAX/api-produtos2/src/main/java/com/controleestoque/api_estoque/model/Produto.java
+/media/aluno/BEAX/api-produtos2/src/main/java/com/controleestoque/api_estoque/repository/CategoriaRepository.java
+/media/aluno/BEAX/api-produtos2/src/main/java/com/controleestoque/api_estoque/repository/EstoqueRepository.java
+/media/aluno/BEAX/api-produtos2/src/main/java/com/controleestoque/api_estoque/repository/FornecedorRepository.java
+/media/aluno/BEAX/api-produtos2/src/main/java/com/controleestoque/api_estoque/repository/ProdutoRepository.java

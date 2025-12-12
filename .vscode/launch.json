@@ -1,0 +1,21 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "MenuCliente",
+            "request": "launch",
+            "mainClass": "com.LB.api_produtos.cli.MenuCliente",
+            "projectName": "api-produtos"
+        },
+        {
+            "type": "java",
+            "name": "Spring Boot-ApiProdutosApplication<api-produtos>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "com.LB.api_produtos.ApiProdutosApplication",
+            "projectName": "api-produtos",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env"
+        }
+    ]
+}
